@@ -1,0 +1,64 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+*.env
+.env.*
+secrets.toml
+
+# ── Ignore all Python files EXCEPT UIchat.py ─────────────────────────────────
+# Ignore every .py at root level
+*.py
+
+# Ignore everything inside chatmodels/ …
+chatmodels/*
+
+# … then un-ignore the one file we want to keep
+!chatmodels/UIchat.py
+
+# Ignore the embeddings folder entirely
+embeddings/
+
+# Ignore the experimental / scratch scripts
+test.py
+
+# ── IDEs & editors ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS artefacts ─────────────────────────────────────────────────────────────
+desktop.ini
+ehthumbs.db
+
+# ── Logs & temp files ─────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.cache

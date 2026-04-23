@@ -1,0 +1,33 @@
+# ── LangChain Core Ecosystem ─────────────────────────────
+langchain==0.2.14
+langchain-core==0.2.33
+langchain-community==0.2.12
+
+# ── LangGraph (agents / workflows) ───────────────────────
+langgraph==0.2.39
+
+# ── Model Providers ──────────────────────────────────────
+langchain-openai==0.1.22
+langchain-google-genai==1.0.10
+langchain-groq==0.1.9
+langchain-mistralai==0.1.13
+
+# ── Embeddings ───────────────────────────────────────────
+langchain-huggingface==0.0.3
+
+# ── Vector Store ─────────────────────────────────────────
+faiss-cpu==1.8.0.post1
+
+# ── Tokenization ─────────────────────────────────────────
+tiktoken==0.7.0
+
+# ── Backend / APIs ───────────────────────────────────────
+fastapi==0.112.2
+uvicorn==0.30.6
+
+# ── Utilities ────────────────────────────────────────────
+python-dotenv==1.0.1
+requests==2.32.3
+
+# ── UI (you are using it) ────────────────────────────────
+streamlit==1.37.1
